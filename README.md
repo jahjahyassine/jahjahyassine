@@ -158,7 +158,7 @@ I enjoy turning ideas into **real, scalable software** — from database archite
   <img src="https://skillicons.dev/icons?i=linkedin" width="48"/>
 </a>
 &nbsp;&nbsp;&nbsp;
-<a href="mailto:yassine.jahjah1@gmail.com">
+<a href="mailto:jahjah.yassine1@gmail.com">
   <img src="https://skillicons.dev/icons?i=gmail" width="48"/>
 </a>
 
